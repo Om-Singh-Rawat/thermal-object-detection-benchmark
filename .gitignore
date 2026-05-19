@@ -216,3 +216,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific
+TrainReal/
+TestReal/
+yolo_dataset/
+conservation_drones_*.zip
+*.zip
+*.tar.gz
+*.pth
+*.pt
+*.onnx
+*.h5
+*.bin
+*.mp4
+*.avi
+runs/
+wandb/
+output_task1/
+kaggle_output/
+Thumbs.db
+desktop.ini
+.DS_Store
+debug_*.jpg
+debug_*.txt
